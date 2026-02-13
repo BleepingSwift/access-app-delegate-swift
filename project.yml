@@ -1,0 +1,23 @@
+name: AccessAppDelegateSwift
+options:
+  bundleIdPrefix: com.bleepingswift
+  deploymentTarget:
+    iOS: "13.0"
+  xcodeVersion: "26.2"
+  generateEmptyDirectories: true
+settings:
+  SWIFT_VERSION: "6.0"
+  SWIFT_STRICT_CONCURRENCY: complete
+targets:
+  AccessAppDelegateSwift:
+    type: application
+    platform: iOS
+    sources:
+      - path: AccessAppDelegateSwift/Sources
+        excludes:
+          - "**/.DS_Store"
+    settings:
+      PRODUCT_BUNDLE_IDENTIFIER: com.bleepingswift.accessappdelegateswift
+      GENERATE_INFOPLIST_FILE: true
+      INFOPLIST_KEY_UIApplicationSceneManifest_Generation: true
+      INFOPLIST_KEY_UILaunchScreen_Generation: true
